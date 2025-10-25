@@ -1,0 +1,99 @@
+<html>
+	<head>
+        <style>
+            body {
+            font-family: Arial, sans-serif;
+            background-image: url('category.gif');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        #content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        #h2 {
+            font-size: 40px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            text-decoration: underline;
+            margin-bottom: 20px;
+            color: antiquewhite;
+        }
+        #ul {
+            font-size: 24px;
+            list-style-type: none;
+            padding-left: 0;
+            text-align: left;
+        }
+        #ul li {
+            margin-bottom: 10px;
+        }
+        a {
+            text-decoration: none;
+            color: #4a4a4a;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        /* Define the animation */
+        @keyframes textAnimation {
+            0% {
+                transform: scale(1);
+            }
+            100% {
+                transform: scale(1.1);
+            }
+        }
+        .box {
+    width: 1150px;
+    /* background-color: aliceblue; */
+    background-image: url('download.jpeg');
+    color: bisque;
+    /* background: rgb(238,174,202); */
+/* background: radial-gradient(circle, rgba(238,174,202,1) 0%, rgba(148,187,233,1) 100%); */
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    gap: 70px;
+    align-items: flex-end;
+    padding: 50px 40px;
+    border-radius: 10px;
+    margin: 0 auto; /* Add this line to center the box horizontally */
+}
+.back-button {
+    position: fixed;
+    bottom: 20px;
+    z-index: 999;
+}
+
+.back-button img {
+    width: 40px;
+    height: auto;
+    cursor: pointer;
+}
+
+        </style>
+    </head>
+        <body bgcolor="#d2c7e0">
+        <br><h2 id="h2" ><u>HOW DOES IT WORK ?</u></h2><br>
+        <div class="box">
+<ul id="ul">
+    <li>A random question will be assigned to you to figure out by using guessing letters’</li><br>
+    <li>You’ll have six chances to guess the right letters. Right guess will push you to next question.</li><br>
+    <li>Every time you guess incorrect, number of guessing chance will be reduced.</li><br>
+    <li>If you succeed in guessing the word, YOU WIN’.</li><br>
+    <li>After guessing wrong word using all hints, right word will be shown and display it as “YOU LOSE”.</li><br><br>
+    <br>
+    </ul>
+</div>
+<div>
+    <a href="d.html" class="back-button">
+        <img src="baccck.png" alt="Back">
+    </a>
+</div>
+
+</body>
+</html>	

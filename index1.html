@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastermind Game</title>
+    <link rel="stylesheet" href="stylen.css">
+    <script src="scripts/num-list.js" defer></script>
+    <script src="scripts/script1.js" defer></script>
+    <script>
+        // JavaScript to reload the page and hide the content div when "Play Again" button is clicked
+        document.querySelector(".play-again").addEventListener("click", function() {
+            // Reload the page
+            location.reload();
+
+            // Select the content div
+            const contentDiv = document.querySelector(".content");
+            
+            // Hide the content div by setting its display property to "none"
+            contentDiv.classList.add("hidden");
+        });
+    </script>
+    
+    <style>
+        /* keyboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.numberButton {
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+}
+
+#clearButton {
+  width: 100px;
+  height: 50px;
+  font-size: 18px;
+} */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="category.html" class="back-button">
+            <img src="baccck.png" alt="Back">
+        </a>
+        <div class="game-modal">
+            <div class="content">
+                 <img src="images/lost.gif" alt="lost">
+                 <h4>Game Over!</h4>
+                 <p>The correct word was: <b></b></p>
+                 <button class="play-again">Play Again</button>
+            </div>
+        </div>
+        <!-- <div class="hangman-box">
+            <img src="images/hangman-0.svg" alt="hangman-img">
+            <h1>Mastermind Game</h1>
+        </div> -->
+        <div class="box-game">
+            <ul class="word-display"></ul>
+            <h4 class="hint-text">
+                Hint:
+               <b>Lorem ipsum dolor sit amet consectetur adipisicing elit.</b>
+            </h4>
+            <h4 class="guesses-text">
+                Incorrect guesses:
+               <b>0 / 5</b>
+            </h4>
+            <!-- <input type="text" id="numberInput" readonly> -->
+<div class="keyboard">
+  <!-- <button class="numberButton">1</button>
+  <button class="numberButton">2</button>
+  <button class="numberButton">3</button>
+  <button class="numberButton">4</button>
+  <button class="numberButton">5</button>
+  <button class="numberButton">6</button>
+  <button class="numberButton">7</button>
+  <button class="numberButton">8</button>
+  <button class="numberButton">9</button>
+  <button class="numberButton">0</button>
+  <button id="clearButton">Clear</button> -->
+</div>
+        </div>
+    </div>
+</body>
+</html>

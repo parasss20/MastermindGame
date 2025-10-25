@@ -1,0 +1,98 @@
+<html>
+	<head>
+		<link rel="stylesheet" href="dds.css">
+		<style> 
+		.title-word {
+  animation: color-animation 4s linear infinite;
+}
+
+.title-word-1 {
+  --color-1: #29c37e;
+  --color-2: #bfc229;
+  --color-3: #dee291;
+}
+
+.title-word-2 {
+  --color-1: #4c8858;
+  --color-2: #c8e759;
+  --color-3: #ddd848;
+}
+@keyframes color-animation {
+  0%    {color: var(--color-1)}
+  32%   {color: var(--color-1)}
+  33%   {color: var(--color-2)}
+  65%   {color: var(--color-2)}
+  66%   {color: var(--color-3)}
+  99%   {color: var(--color-3)}
+  100%  {color: var(--color-1)}
+}
+#myDIV{
+  display: grid;
+  place-items: center;  
+  text-align: center;
+  height: 100vh;
+
+}
+
+.title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 8.5vw;
+  text-transform: uppercase;
+}
+
+		.back-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 999;
+        }
+
+        .back-button img {
+            width: 50px;
+            height: auto;
+            cursor: pointer;
+        }
+
+		.icon-below {
+            display: block;
+            margin-top: 20px; /* Adjust as needed */
+            width: 50px; /* Adjust as needed */
+            height: auto;
+            margin: 20px auto 0; /* Center the icon horizontally */
+        }
+        
+			/* #myDIV {
+			  width: 300px;
+			  height: 150px;
+			  border: 15px solid #d57013;
+			  animation: mymove 5s infinite;
+			}
+			
+			@keyframes mymove {
+			  50% {border-color: #c1540b;}
+			} */
+			</style>
+	</head>
+	<body>
+		<a href="d.html" class="back-button">
+			<img src="previous.png" alt="Back">
+		</a>
+	<section class="index-category">
+		<div id="myDIV">
+				<h2 class="title">
+				  <span class="title-word title-word-1">SELECT</span>
+				  <span class="title-word title-word-2">CATEGORY</span>
+				  <!-- <img class="icon-below" src="niche.png" alt="Icon"> -->
+				</h2>
+			<!-- <p>SELECT CATEGORY</p> -->
+			</div>
+		<a href="index1.html" class="index-category-box">
+			<div class="dark-overlay"></div>
+		</a>
+		<a href="index.html" class="index-category-box">
+			<div class="dark-overlay"></div>
+		</a>
+	</section>
+	</body>
+</html>

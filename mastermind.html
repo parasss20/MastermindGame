@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game website With HTML & CSS</title>
+
+    <link rel="stylesheet" href="dds.css">
+
+ 
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Poppins:wght@300;400;500;600;700;800;900&family=Raleway:ital@1&display=swap" rel="stylesheet">
+
+ 
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <div class="main-width">
+
+            <header>
+
+                <div class="logo">
+
+                    <h2><a href="#">GameOn</a></h2>
+
+                </div>
+
+                <nav>
+
+                    <ul>
+
+                        <li class="active"><a href="#">Games</a></li>
+
+                        <li><a href="#">Reviews</a></li>
+
+                        <li><a href="#">Faq</a></li>
+
+                        <li><a href="#">Chat</a></li>
+
+                        <li class="btn"> <a href="#">Download</a></li>
+
+                    </ul>
+
+                </nav>
+
+            </header>
+
+            <div class="content">
+
+                <div class="main-text">
+
+                    <h6>#1 Trending</h6>
+
+                    <h3>Epic Games</h3>
+
+                    <h1>MASTERMIND</h1>
+
+                    <p>Mastermind is a code-breaking guessing game.
+
+                    It is two player game available in offine mode. It helps to develop many different skills such as spatial reasoning,
+
+                    logical reasoning, problem-solving, and even computer science.</p>
+
+                    <a href="#">Play Now</a>
+
+                    <a href="#" class="cta"><i class="fa-solid fa-play"></i> Watch GamePlay</a>
+
+                </div>
+
+ 
+
+                <div class="social">
+
+                    <a href="#"><i class="fa-brands fa-windows"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-apple"></i></a>
+
+                    <a href="#"><i class="fa-solid fa-n"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-android"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-playstation"></i></a>
+
+                    <a href="#"><i class="fa-brands fa-xbox"></i></a>
+
+                </div>
+
+                <div class="image">
+
+                    <img src="bggg.png">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
+
+ 
+
+ 
+
+CSS:-
+
+ 
+
+*{
+
+    padding: 0;
+
+    margin: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-family: 'Raleway', sans-serif;
+
+ 
+
+}
+
+body{
+
+    overflow-x: hidden;
+
+}
+
+.main-width{
+
+    width: 10000px;
+
+    max-width: 90%;
+
+    margin: 0 auto;
+
+}
+
+.hero{
+
+    height: 100%;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    background-image: url(Premium\ Vector\ _\ Neon\ background\ effect\ design.jpeg);
+
+    background-repeat: no-repeat;
+
+    background-size: 100% 120%;
+
+ 
+
+    position: relative;
+
+}
+
+.hero header .logo h2 a{
+
+    display: block;
+
+    font-size: 32px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    color: white;
+
+ 
+
+}
+
+.hero header{
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 40px 0 30px;
+
+}
+
+nav ul li{
+
+    list-style: none;
+
+    display: inline-block;
+
+}
+
+nav ul li a{
+
+    text-decoration: none;
+
+    color: white;
+
+    margin-left: 60px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    border-bottom: 2px solid transparent;
+
+    transition: .4s;
+
+}
+
+nav ul li:not(:last-child) a:hover,
+
+nav ul li:not(:last-child) a:focus{
+
+    border-bottom: 2px solid white;
+
+}
+
+nav ul li.active a{
+
+    border-bottom: 2px solid white;
+
+}
+
+nav ul li.btn a{
+
+    background: transparent;
+
+    color: white;
+
+    border: 1px solid #f5dca8;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    line-height: 1.4;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    margin-left: 150px;
+
+}
+
+nav ul li.btn:hover a{
+
+    border: 1px solid white;
+
+    color: black;
+
+    background: white;
+
+    transition: .4s;
+
+}
+
+.content{
+
+    padding-top: 140px;
+
+}
+
+.content .main-text{
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-bottom: 50px;
+
+}
+
+.content .main-text h6{
+
+    font-size: 14px;
+
+    font-weight: 400px;
+
+    color: white;
+
+    margin-bottom: 40px;
+
+}
+
+.content .main-text h1{
+
+    font-size: 90px;
+
+    line-height: 1;
+
+    color: white;
+
+    margin: 0px 0px 45px;
+
+    font-family: 'Permanent Marker', cu
+
+}
+
+.content .main-text h3{
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    color: white;
+
+}
+
+.content .main-text p{
+
+    max-width: 100%;
+
+    width: 480px;
+
+    color: white;
+
+    line-height: 15px;
+
+    font-size: 15px;
+
+    margin-bottom: 50px;
+
+}
+
+.content .main-text a{
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: black;
+
+    background: white;
+
+    border: 1px solid white;
+
+    padding: 9px 25px;
+
+    line-height: 1.4;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+}
+
+.content .main-text a:hover{
+
+    transform: scale(1.2);
+
+    border: 1px solid #f5dca8;
+
+    background: transparent;
+
+    color: white;
+
+    transition: .4s;
+
+}
+
+.content .main-text a.cta{
+
+    border: 1px solid #f5dca8;
+
+    color: white;
+
+    background: transparent;
+
+    margin-left: 20px;
+
+}
+
+.content .main-text a.cta i{
+
+    margin-right: 12px;
+
+}
+
+.content .main-text a:hover{
+
+    color: black;
+
+    background: white;
+
+    border: 1px solid white;
+
+    transition: .4s;
+
+}
+
+.content .social{
+
+    position: relative;
+
+    z-index: 2;
+
+    margin-top: 100px;
+
+    padding-bottom: 40px;
+
+}
+
+.content .social a{
+
+    display: inline-block;
+
+    color: #f5dcac;
+
+    margin-right: 24px;
+
+    font-size: 24px;
+
+}
+
+.content .social a:hover{
+
+    transform: scale(1.6);
+
+    transition: .4s;
+
+    color: white;
+
+}
+
+.image{
+
+    position: absolute;
+
+    width: 200%;
+
+    height: 85%;
+
+    bottom: 0;
+
+    right: 0;
+
+    text-align: right;
+
+}
+
+.image img{
+
+    height: 100%;
+
+}

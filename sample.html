@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guessing Game</title>
+    <style>
+        .game-modal {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: white;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 5px;
+            text-align: center;
+            z-index: 999;
+        }
+    </style>
+</head>
+<body>
+    <h1>Guessing Game</h1>
+    <div class="word-display"></div>
+    <div class="guesses-text">Incorrect Guesses: <b>0 / 7</b></div>
+    <div class="keyboard"></div>
+    <div class="game-modal" id="gameModal">
+        <h2></h2>
+        <p></p>
+    </div>
+
+    <script>
+        const wordList = ["apple", "banana", "orange", "strawberry", "kiwi"];
+        const maxGuesses = 7;
+
+        let currentWord, correctLetters, wrongGuessCount;
+
+        const wordDisplay = document.querySelector(".word-display");
+        const guessesText = document.querySelector(".guesses-text b");
+        const keyboardDiv = document.querySelector(".keyboard");
+        const gameModal = document.getElementById("gameModal");
+
+        const resetGame = () => {
+            correctLetters = [];
+            wrongGuessCount = 0;
+            guessesText.innerText = `${wrongGuessCount} / ${maxGuesses}`;
+            wordDisplay.innerHTML = currentWord.split("").map(() => `<span class="letter"></span>`).join("");
+            // gameModal.style.display = "none";
+            gameModal.classList.remove("show");
+        }
+
+        const getRandomWord = () => {
+            currentWord = wordList[Math.floor(Math.random() * wordList.length)];
+            resetGame();
+        }
+
+        const gameOver = (isVictory) => {
+            gameModal.style.display = "block";
+            gameModal.querySelector("h2").innerText = isVictory ? "You Win!" : "You Lose!";
+            gameModal.querySelector("p").innerText = isVictory ? `The word was: ${currentWord}` : `You couldn't guess the word: ${currentWord}`;
+        }
+
+        const initGame = (button, clickedLetter) => {
+            if (currentWord.includes(clickedLetter)) {
+                [...currentWord].forEach((letter, index) => {
+                    if (letter === clickedLetter) {
+                        correctLetters.push(letter);
+                        wordDisplay.querySelectorAll(".letter")[index].innerText = letter;
+                    }
+                });
+            } else {
+                wrongGuessCount++;
+            }
+            button.disabled = true;
+            guessesText.innerText = `${wrongGuessCount} / ${maxGuesses}`;
+
+            if (wrongGuessCount >= maxGuesses) {
+                gameOver(false); // Display "You Lose" message
+            }
+            if (correctLetters.length === currentWord.length) {
+                gameOver(true); // Display "You Win" message
+            }
+        }
+
+        // Creating keyboard buttons and adding event listeners
+        for (let i = 97; i <= 122; i++) {
+            const button = document.createElement("button");
+            button.innerText = String.fromCharCode(i);
+            keyboardDiv.appendChild(button);
+            button.addEventListener("click", e => initGame(e.target, String.fromCharCode(i)));
+        }
+
+        getRandomWord();
+    </script>
+</body>
+</html>
